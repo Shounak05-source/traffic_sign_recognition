@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (large - download with src/download_data.py)
+data/*
+!data/README.md
+
+# Raw model checkpoints, if you add any later
+*.h5
+
+# Secrets - NEVER commit these
+.kaggle/
+kaggle.json
+access_token
+.env
+
+# Misc
+.ipynb_checkpoints/
+.DS_Store
